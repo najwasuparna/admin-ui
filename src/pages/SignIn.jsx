@@ -1,13 +1,13 @@
-import React from 'react';
-import AuthLayout from '../components/Layouts/AuthLayout';
-import FormSignIn from '../components/Fragments/FormSignIn';
+import React from "react";
+import AuthLayout from "../components/Layouts/AuthLayout";
+import FormSignIn from "../components/Fragments/FormSignIn";
 
-function signIn() {
+function SignIn() {
   return (
     <AuthLayout>
-        <FormSignIn />
+      <FormSignIn />
     </AuthLayout>
   );
 }
 
-export default signIn;
+export default SignIn;
